@@ -41,7 +41,7 @@
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/ICP4/Documentation/3.png) 
 
 
-# Implementing the Naive Bayes method
+# Implementing the RBF SVM
 
 * Imported the necessary libraries which are naive_bayes, pandas, model_selection, and metrics.
 * Read the data from CSV and created a DataFrame.
