@@ -11,19 +11,19 @@
 
 * Create a data member to count the number of Employees
 
--Added a counter variable C in the code to count the number the employees
+* Added a counter variable C in the code to count the number the employees
 
 * Create a constructor to initialize name, family, salary, department
 
--Created the __init__ constructor method to initialize the name, family, salary, and department for the employee
+* Created the __init__ constructor method to initialize the name, family, salary, and department for the employee
 
 * Create a function to the average salary
 
-- Used the salary_sum variable called get_sum which initialized as the class attribute counter to calculate the average salary for all the employees
+* Used the salary_sum variable called get_sum which initialized as the class attribute counter to calculate the average salary for all the employees
 
 * Create a Fulltime Employee class and it should inherit the properties of Employee class
 
-- Implementing the inheritance by calling the class as the parameter to the full-time employee class
+* Implementing the inheritance by calling the class as the parameter to the full-time employee class
 
 * Create the instances of Fulltime Employee class and Employee class and call their member functions.
 
