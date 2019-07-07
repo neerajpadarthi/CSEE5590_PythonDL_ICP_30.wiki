@@ -38,3 +38,35 @@
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP1/Documentation/5.png)
 
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP1/Documentation/6.png)
+
+# Changing Data Source - Breast Cancer dataset 
+
+* Importing the necessary libraries in Python which are Pandas, Keras and Sklearn.
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP1/Documentation/1-1.png)  
+
+* Reading the CSV as a pandas data frame.
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP1/Documentation/1-2.png) 
+
+* Dividing the data source into X and Y variables.
+* In the given dataset Target Variable is the diagnosis. So the Y variable will be Diagnosis.
+* Slicing the features for x variables and y variable accordingly.
+* Dropping the NAN column from the X data frame as it is not significant for the model.
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP1/Documentation/1-3.png) 
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP1/Documentation/1-4.png) 
+
+* In the given dataset the target variable is in Categorical from but we would be requiring it in the numerical form in order to train the model. So using the Lambda function mapped the 'M' to 0 and 'B' to 1. Also, the verified the value counts to the before and after.
+ 
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP1/Documentation/1-5.png) 
+
+* Splitting the data into test and train.
+* 25% of the dataset in test and remaining is training split.
+* Initializing the Sequential Model.
+* We used only one hidden layer and one output layer.
+* Hyperparameters used are Number of neurons: 30, Input Dim: 30, Activation: Relu and Activation for output: Sigmoid
+* Found out the binary_crossentropy loss as 31 and Accuracy with one hidden layer, we got around 90%
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP1/Documentation/1-6.png)
