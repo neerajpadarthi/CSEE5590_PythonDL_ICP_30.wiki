@@ -67,7 +67,7 @@
 * 1st layer used is Embedded layer which finds out the meaning and captures the semantic relationships within the data. It follows the default word2vec algorithm which looks at the bigrams relationship among the data 
 * 2nd layer - No of neurons is 300 and activation function is relu.
 * Output layer - No of neurons is 20 and activation function is softmax as the output layer
-* No of the epoch is 5, Batch size is 256, callback is tensorboard and loss function used is sparse_categorical_crossentropy
+* No of the epoch is 5, Batch size is 256 and loss function used is sparse_categorical_crossentropy
 * Accuracy is 62%
 
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP3/Documentation/9.png)
@@ -84,7 +84,7 @@
 * Used the deep learning sequential model with 1 layers.
 * 1st layer - No of neurons is 300 and activation function is relu.
 * Output layer - No of neurons is 20 and activation function is softmax as the output layer
-* No of the epoch is 5, Batch size is 256, callback is tensorboard and loss function used is sparse_categorical_crossentropy
+* No of the epoch is 5, Batch size is 256 and loss function used is sparse_categorical_crossentropy
 * Accuracy is 6.7%
 
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP3/Documentation/11.png)
