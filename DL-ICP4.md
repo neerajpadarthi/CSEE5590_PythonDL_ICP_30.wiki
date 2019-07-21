@@ -64,12 +64,12 @@
 
 * Seeing the first 4 numerical labeled data in the test, and then do inferencing to check what the prediction of the fitted model.
 
+* Check the same index value in the predicted values it should be highest compared to other 9 values then it is predicted correctly. The third image has 1 for the 9th class and see the values in the predicted values, it is the highest values.
+
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP4/Documentation/8.png)
 
 ## Tensorboard plots
 
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP4/Documentation/graph.png)
-
-
-
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP4/Documentation/7-2.png)
 
