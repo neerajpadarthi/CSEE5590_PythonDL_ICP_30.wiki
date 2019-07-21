@@ -80,6 +80,44 @@
 
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP5/Documentation/9.png)
 
+## Tensorboard loss and accuracy
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP5/Documentation/tensor.png)
 
 
+## Performing on SPAM data set
+## Reading 
+
+* Reading the CSV as a pandas data frame.
+* Having only necessary two columns in the data frame.
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP5/Documentation/10.png)
+
+## Preprocessing the data
+
+* Converting the text data into lower case
+* Replacing the special characters in the text data with empty space
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP5/Documentation/11.png)
+
+## Converting text data into the numerical format and developing the model.
+
+* Maximum features taken is 2000.
+* Used the tokenizer API and performed fit to text and text to sequence methods on the text data.
+* No of neurons and embedded dimensions are 128 and 196
+* Initialized the sequential layer
+* Added the embedded layer, dropout is 0.2 and output layer is softmax
+* Loss used is categorical_crossentropy, the optimizer is Adam and Metics is accuracy.
+* Converting the categorical Y data to the numerical format and split it into test and train data.
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP5/Documentation/12.png)
+
+## Running the model
+
+* Converting the categorical Y data to the numerical format and split it into test and train data
+* Batch size used is 32 and called the model 
+* Fit on the train data, no of epochs used is 2
+* performed evaluate to calculate the accuracy and loss values
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP5/Documentation/13.png)
 
