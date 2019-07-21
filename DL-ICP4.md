@@ -24,10 +24,8 @@
 ## Running the existing model
 
 * Initializing the deep learning sequential model.
-* Adding Conv2D layer is activation: Relu 
-* Adding dropout layer 0.2
-* Adding Conv2D layer is activation: Relu 
-* Adding MaxPooling2D layer of pool size (2,2)
+* Add a Conv2d Hidden layer with activation function "Relu" and with 32 neurons
+* adding the max pooling with (2,2) size.
 * Flatting the layer
 * No of neurons in the dense layer is 512, activation: Relu and dropout of 0.2
 * Adding a final layer of softmax to generate the predicted outputs.
@@ -54,7 +52,7 @@
 * No of epochs were given is 1, as per the system configurations constrains.
 * The loss function used is categorical_crossentropy and LR is 0.01, a metric used is accuracy
 * Accuracy is 27%
-* As of now, we can see that the accuracy is reduced and but if we increase the no of epochs on the both the cases the second case could yield more accuracy than the 1st.
+* As of now, we can see that the accuracy is reduced and but if we increase the no of epochs on both the cases the second case could yield more accuracy than the 1st.
 
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP4/Documentation/5.png)
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP4/Documentation/6.png)
