@@ -35,7 +35,7 @@
 
 # Visualize 
 
-* Visualizing 10 input and reconstructed images from train set and the images which are recorsturcted in decoded phase
+* Visualizing 10 input and reconstructed images from train set and the images which are reconstructed in decoded phase
 
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP6/Documentation/4.png)
   
@@ -48,3 +48,40 @@
 
 ![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP6/Documentation/6.png)
 
+# Importing and reading Denoising Data 
+
+* Importing the necessary libraries Keras and Matplotlib significant ones.
+* Loading the fashion MNIST data and split into test and train.
+* Dividing the data by 255 to make it standardize and reshaping it into a single feature vector.
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP6/Documentation/2-1.png)
+
+# Noise Factor
+
+* Adding the noise factors to the train test splits.
+* Noise factor controls the noisiness of the images.
+* Making sure that the feature vector values are in between the range of 0 and 1
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP6/Documentation/2-2.png)
+
+# Building Model
+
+* Ran with the existing model
+* Activation is relu for the input layers and Activation is sigmoid for the output layer.
+* Compiling the model with the optimizer adadelta and metric is acc
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP6/Documentation/-3.png)
+
+# Fit Model
+
+* Fitting the model with the train splits. Here we will fit the data with train data and noisy-train data.
+* Epochs is 10 and batch size is 256
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP6/Documentation/2-4.png)
+
+# Visualize 
+
+* Visualizing 10 input and reconstructed images from train set and the images which are reconstructed in decoded phase
+
+![](https://github.com/neerajpadarthi/CSEE5590_PythonDL_ICP_30/blob/master/DL%20ICP6/Documentation/4.png)
+  
